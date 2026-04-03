@@ -1,0 +1,20 @@
+.empty-reminder {
+    padding: 0.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.groups {
+    display: flex;
+    flex-direction: column;
+    gap:0.2rem;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+}
+.group {
+    list-style: none;
+    background-color:gainsboro;
+    margin: 0.2rem;
+    padding:0.5rem;
+}

@@ -1,0 +1,28 @@
+header {
+  display: flex;
+  flex-direction: row;
+  background-color:lightpink;
+}
+
+.header-logo {
+  width:135px;
+  height: 135px;
+}
+
+.header-title {
+  text-align: center;
+  margin: auto;
+}
+
+.control-container {
+  display:flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.user-greeting {
+  margin: 0;
+  white-space: nowrap;
+  font-size: 1.2rem;
+}

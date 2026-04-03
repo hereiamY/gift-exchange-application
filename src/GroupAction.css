@@ -1,0 +1,12 @@
+.assignee {
+    font: bold;
+}
+
+.assigned-user {
+    color:brown;
+    font: bold;
+}
+
+.action-button {
+    cursor: pointer;
+}
